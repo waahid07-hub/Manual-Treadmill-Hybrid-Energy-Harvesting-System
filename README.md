@@ -57,11 +57,11 @@ The prototype demonstrates the electrical output through an LED connected to the
 
 ### Hardware Prototype
 
-![Hardware Setup](Hardware-Images/Hardware-Setup.jpeg)
+![Hardware Setup](Hardware_Image/Hardware-Setup.jpeg)
 
 ### LED Output Demonstration
 
-![LED Output Demonstration](Hardware-Images/LED-Output-Demonstration.png)
+![LED Output Demonstration](Hardware_Image/LED-Output-Demonstration.jpeg)
 
 ## Results
 
