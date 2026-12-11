@@ -7,16 +7,15 @@ The following components were used to develop the Manual Treadmill Hybrid Energy
 | 1 | Piezoelectric Discs | 10 | Convert applied mechanical pressure into electrical energy. |
 | 2 | DC Motor / Generator | 1 | Generate electrical energy from rotational motion. |
 | 3 | Bridge Rectifier | As required | Convert AC output into DC. |
-| 4 | Schottky Diodes | As required | Used in rectification circuits. |
-| 5 | 1N4007 Diodes | As required | Used for rectification and circuit protection. |
-| 6 | Electrolytic Capacitors | As required | Filter electrical output. |
-| 7 | Supercapacitor (5.5 V, 1 F) | 1 | Intended for electrical energy storage. |
-| 8 | DC-DC Buck-Boost Converter | 1 | Regulate the output voltage. |
-| 9 | Resistors | As required | Used for circuit connections and current control. |
-| 10 | LEDs | 3 | Indicate electrical output. |
-| 11 | Breadboard | 1 | Assemble the prototype circuit. |
-| 12 | Connecting Wires | As required | Establish electrical connections. |
-| 13 | Switch | 1 | Control the circuit supply. |
+| 4 | 1N4007 Diodes | As required | Used for rectification and circuit protection. |
+| 5 | Electrolytic Capacitors | As required | Filter electrical output. |
+| 6 | Supercapacitor (5.5 V, 1 F) | 1 | Intended for electrical energy storage. |
+| 7 | DC-DC Buck-Boost Converter | 1 | Regulate the output voltage. |
+| 8 | Resistors | As required | Used for circuit connections and current control. |
+| 9 | LEDs | 3 | Indicate electrical output. |
+| 10 | Breadboard | 1 | Assemble the prototype circuit. |
+| 11 | Connecting Wires | As required | Establish electrical connections. |
+| 12 | Switch | 1 | Control the circuit supply. |
 
 ## Component Functions
 
